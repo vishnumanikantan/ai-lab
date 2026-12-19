@@ -1,2 +1,4 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+Remote Technical Lead building payment, identity and SaaS systems for US and European clients. Core engineer
+on real-time Autopay for ~500,000 accounts and a 750,000-account billing conversion at a US telecom; architected
+a multi-tenant access platform from scratch. 6+ years in Java/Spring Boot, GKE and Apigee. Built a governed
+platform hosting 5 AI agents, and ships faster with AI coding agents under strict review.
